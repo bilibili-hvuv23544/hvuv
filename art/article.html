@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>打字练习</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="toolbar">
+    <span class="brand">打字练习</span>
+    <label class="field">
+      <span>文章</span>
+      <select id="article-select"></select>
+    </label>
+    <button id="restart-button" type="button">重新开始</button>
+    <span id="status" class="status" role="status"></span>
+  </header>
+
+  <main>
+    <section class="stats" aria-label="练习数据">
+      <div class="stat"><span class="stat-label">速度</span><span class="stat-value" id="stat-speed">0</span><span class="stat-unit">字/分</span></div>
+      <div class="stat"><span class="stat-label">正确率</span><span class="stat-value" id="stat-accuracy">100</span><span class="stat-unit">%</span></div>
+      <div class="stat"><span class="stat-label">用时</span><span class="stat-value" id="stat-time">0.0</span><span class="stat-unit">秒</span></div>
+      <div class="stat"><span class="stat-label">错误</span><span class="stat-value" id="stat-errors">0</span><span class="stat-unit">次</span></div>
+      <div class="stat"><span class="stat-label">进度</span><span class="stat-value" id="stat-progress">0</span><span class="stat-unit">%</span></div>
+    </section>
+
+    <article id="text-panel" class="text-panel" aria-live="off"></article>
+
+    <div class="input-row">
+      <input id="typing-input" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="输入上面高亮的那一行，打完自动跳到下一行">
+    </div>
+    <p class="hint">灰色是还没打到的字，黑色是打对的，红色块是打错的。打错可以退格改正，整行完全正确才会跳到下一行。</p>
+
+    <section id="result-panel" class="result-panel" hidden>
+      <h2>整篇打完了</h2>
+      <dl class="result-list">
+        <div><dt>速度</dt><dd><span id="result-speed">0</span> 字/分</dd></div>
+        <div><dt>正确率</dt><dd><span id="result-accuracy">100</span> %</dd></div>
+        <div><dt>用时</dt><dd><span id="result-time">0.0</span> 秒</dd></div>
+        <div><dt>错误</dt><dd><span id="result-errors">0</span> 次</dd></div>
+      </dl>
+      <button id="again-button" type="button">再打一遍</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
