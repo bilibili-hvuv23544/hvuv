@@ -1,0 +1,5 @@
+# 文章清单：每行一条「文章名=文章路径」
+# 路径相对本文件所在目录（即 index.html 同级），只支持 .txt；以 # 开头的行会被忽略
+匆匆=./congcong.txt
+桃花源记=./taohuayuanji.txt
+English 练习=./english-sample.txt
