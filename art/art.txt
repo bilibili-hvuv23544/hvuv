@@ -3,3 +3,4 @@
 匆匆=./congcong.txt
 桃花源记=./taohuayuanji.txt
 English 练习=./english-sample.txt
+狼=./lang.txt
